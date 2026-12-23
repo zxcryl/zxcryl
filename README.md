@@ -1,4 +1,6 @@
-## Hi there 👋
+# zxcryl (Zac Royle)
+
+All my work is [AI:0](https://0rwx.com/)
 
 <!--
 **zxcryl/zxcryl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
