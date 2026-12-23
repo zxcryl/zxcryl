@@ -1,4 +1,4 @@
-# zxcryl (Zac Royle)
+# Zac Royle (zxcryl)
 
 All my work is [AI:0](https://0rwx.com/)
 
